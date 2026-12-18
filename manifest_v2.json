@@ -1,0 +1,32 @@
+{
+  "item": {
+    "id": "com.acd.darkharbor",
+    "restype": "quick_app",
+    "name": "暗港撤离",
+    "description": "《暗港撤离》—— 腕上搜打撤，方寸定生死\n把整座封锁区装进 336×480 的手环屏幕：2D 分区地图任你摸黑探索，从白到金的五级容器与 10 秒开锁保险箱藏着下一件神装，而游荡的小怪和随时召人的首领，可能就在下一格等你。18 把枪、12 种配件、6 级护甲、5 档背包，从格洛克到渡鸦-9，从废弃码头一路杀进方舟核心。24 个主线任务、6 张地图、深潜词缀与轮回 NG+，每一次下潜都是赌上全身家当的豪赌——搜得越狠，撤得越要漂亮。活着带出去的，才叫战利品。\n\n#预售阶段，游戏会一直更新，不会弃坑的！",
+    "preview": [
+      "media/暗港撤离-预览1-2D探索.png",
+      "media/暗港撤离-预览2-保险箱开锁.png",
+      "media/暗港撤离-预览3-遭遇战斗.png"
+    ],
+    "icon": "media/Dark Harbor app icon.webp",
+    "cover": "media/Dark Harbor typography poster.webp",
+    "author": [
+      {
+        "name": "ACDAAB",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/com.acd.darkharbor.release.1.1.0.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
